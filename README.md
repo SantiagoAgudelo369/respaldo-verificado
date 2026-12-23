@@ -42,6 +42,6 @@ python3 -m unittest discover -s tests
 
 Python 3.11 o más nuevo, sin instalar nada.
 
-Lo escribo con Claude Code: yo defino qué tiene que pasar, lo pruebo y respondo por lo que publico. Licencia MIT.
+Lo mantengo y respondo por lo que publico. Licencia MIT.
 
 *English: backs up SQLite databases and folders, then restores the archive to a temp dir and checks hashes, integrity and row counts before calling it good.*
